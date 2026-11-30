@@ -1,0 +1,44 @@
+
+name: Build Kernel A02 OC
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-22.04
+    steps:
+      - name: Baixar codigo do kernel
+        uses: actions/checkout@v4
+        with:
+          depth: 1
+
+      - name: Instalar dependencias e Toolchain GCC
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y bc bison build-essential ccache curl flex git libssl-dev libncurses5-dev lzop python2 python3 wget zip
+          git clone --depth=1 https://github.com/LineageOS/android_prebuilts_gcc_linux-x86_arm_arm-linux-androideabi-4.9 toolchain
+
+      - name: Compilar Kernel A02
+        run: |
+          export ARCH=arm
+          export SUBARCH=arm
+          export CROSS_COMPILE=$(pwd)/toolchain/bin/arm-linux-androideabi-
+          mkdir -p out
+          make O=out ARCH=arm a02_defconfig
+          make O=out ARCH=arm KCFLAGS=-w CONFIG_SECTION_MISMATCH_WARN_ONLY=y -j$(nproc)
+
+      - name: Empacotar no AnyKernel3
+        run: |
+          git clone --depth=1 https://github.com/osm0sis/AnyKernel3
+          cp out/arch/arm/boot/zImage* AnyKernel3/
+          sed -i 's/do.devicecheck=1/do.devicecheck=0/g' AnyKernel3/anykernel.sh
+          sed -i 's|/dev/block/platform/omap/omap_hsmmc.0/by-name/boot|/dev/block/by-name/boot|g' AnyKernel3/anykernel.sh
+          cd AnyKernel3
+          zip -r9 ../Kernel-A02-OC.zip * -x .git README.md *placeholder
+
+      - name: Disponibilizar ZIP para download
+        uses: actions/upload-artifact@v4
+        with:
+          name: Kernel-A02-OC
+          path: Kernel-A02-OC.zip
