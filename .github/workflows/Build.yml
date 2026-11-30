@@ -26,8 +26,8 @@ jobs:
           export CROSS_COMPILE=$(pwd)/toolchain/bin/arm-linux-androideabi-
           mkdir -p out
           make O=out ARCH=arm a02_defconfig
-          make O=out ARCH=arm KCFLAGS=-w CONFIG_SECTION_MISMATCH_WARN_ONLY=y -j$(nproc)
-
+          make O=out ARCH=arm HOSTCFLAGS="-fcommon" KCFLAGS=-w CONFIG_SECTION_MISMATCH_WARN_ONLY=y -j$(nproc)
+    
       - name: Empacotar no AnyKernel3
         run: |
           git clone --depth=1 https://github.com/osm0sis/AnyKernel3
