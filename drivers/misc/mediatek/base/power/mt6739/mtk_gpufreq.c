@@ -193,7 +193,6 @@ static void __iomem *g_apmixed_base;
 
 /* MT6739TW Use VCORE DVFS and need on/off VCORE & frequency control only */
 #define GPU_DVFS_FREQ0_6739TW (570000) /* KHz - Boot seguro */
-#define GPU_DVFS_FREQ3_6739TW (740000) /* KHz - Overclock perigoso */
 #define GPU_DVFS_FREQ1_6739TW (650000) /* KHz - Overclock estavel */
 #define GPU_DVFS_FREQ2_6739TW (482500) /* KHz */
 #define GPU_DVFS_FREQ3_6739TW (290000) /* KHz */
