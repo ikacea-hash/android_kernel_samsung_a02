@@ -25,8 +25,8 @@ jobs:
           export SUBARCH=arm
           export CROSS_COMPILE=$(pwd)/toolchain/bin/arm-linux-androideabi-
           mkdir -p out
-          make O=out ARCH=arm crdroid_a02_defconfig
-           sed -i '/lastbus/d' drivers/misc/mediatek/debug_latch/Makefile
+                    make O=out ARCH=arm a02_defconfig
+          ./scripts/config --file out/.config -e OVERLAY_FS -e EXT4_FS_SECURITY -d SEC_KNOX -d RKP_CFP -d UH
           make O=out ARCH=arm olddefconfig
           make O=out ARCH=arm HOSTCFLAGS="-fcommon" KCFLAGS=-w CONFIG_SECTION_MISMATCH_WARN_ONLY=y -j$(nproc)
     
