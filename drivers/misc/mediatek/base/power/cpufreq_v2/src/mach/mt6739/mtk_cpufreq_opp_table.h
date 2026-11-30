@@ -15,12 +15,12 @@
 #include "mtk_cpufreq_config.h"
 
 /* for DVFS OPP table LL */
-#define CPU_DVFS_FREQ0_LL_FY   2002000    /* KHz - 2.00 GHz */
-#define CPU_DVFS_FREQ1_LL_FY   1898000    /* KHz - 1.90 GHz */
-#define CPU_DVFS_FREQ2_LL_FY   1807000    /* KHz - 1.80 GHz */
-#define CPU_DVFS_FREQ3_LL_FY   1703000    /* KHz - 1.70 GHz */
-#define CPU_DVFS_FREQ4_LL_FY   1599000    /* KHz - 1.60 GHz */
-#define CPU_DVFS_FREQ5_LL_FY   1500000    /* KHz - 1.50 GHz */
+#define CPU_DVFS_FREQ0_LL_FY   1500000    /* KHz - Boot seguro 1.50 GHz */
+#define CPU_DVFS_FREQ1_LL_FY   2002000    /* KHz - 2.00 GHz */
+#define CPU_DVFS_FREQ2_LL_FY   1898000    /* KHz - 1.90 GHz */
+#define CPU_DVFS_FREQ3_LL_FY   1807000    /* KHz - 1.80 GHz */
+#define CPU_DVFS_FREQ4_LL_FY   1703000    /* KHz - 1.70 GHz */
+#define CPU_DVFS_FREQ5_LL_FY   1599000    /* KHz - 1.60 GHz */
 #define CPU_DVFS_FREQ6_LL_FY   1404000    /* KHz */
 #define CPU_DVFS_FREQ7_LL_FY   1274000    /* KHz */
 #define CPU_DVFS_FREQ8_LL_FY   1196000    /* KHz */
@@ -33,12 +33,12 @@
 #define CPU_DVFS_FREQ15_LL_FY  962000     /* KHz */
 
 
-#define CPU_DVFS_FREQ0_LL_SB   2002000    /* KHz - 2.00 GHz */
-#define CPU_DVFS_FREQ1_LL_SB   1898000    /* KHz - 1.90 GHz */
-#define CPU_DVFS_FREQ2_LL_SB   1807000    /* KHz - 1.80 GHz */
-#define CPU_DVFS_FREQ3_LL_SB   1703000    /* KHz - 1.70 GHz */
-#define CPU_DVFS_FREQ4_LL_SB   1599000    /* KHz - 1.60 GHz */
-#define CPU_DVFS_FREQ5_LL_SB   1500000    /* KHz - 1.50 GHz */
+#define CPU_DVFS_FREQ0_LL_SB   1500000    /* KHz - Boot seguro 1.50 GHz */
+#define CPU_DVFS_FREQ1_LL_SB   2002000    /* KHz - 2.00 GHz */
+#define CPU_DVFS_FREQ2_LL_SB   1898000    /* KHz - 1.90 GHz */
+#define CPU_DVFS_FREQ3_LL_SB   1807000    /* KHz - 1.80 GHz */
+#define CPU_DVFS_FREQ4_LL_SB   1703000    /* KHz - 1.70 GHz */
+#define CPU_DVFS_FREQ5_LL_SB   1599000    /* KHz - 1.60 GHz */
 #define CPU_DVFS_FREQ6_LL_SB   1404000    /* KHz */
 #define CPU_DVFS_FREQ7_LL_SB   1274000    /* KHz */
 #define CPU_DVFS_FREQ8_LL_SB   1196000    /* KHz */
@@ -50,12 +50,12 @@
 #define CPU_DVFS_FREQ14_LL_SB  962000     /* KHz */
 #define CPU_DVFS_FREQ15_LL_SB  962000     /* KHz */
 
-#define CPU_DVFS_FREQ0_LL_FY2  2002000    /* KHz - 2.00 GHz */
-#define CPU_DVFS_FREQ1_LL_FY2  1898000    /* KHz - 1.90 GHz */
-#define CPU_DVFS_FREQ2_LL_FY2  1807000    /* KHz - 1.80 GHz */
-#define CPU_DVFS_FREQ3_LL_FY2  1703000    /* KHz - 1.70 GHz */
-#define CPU_DVFS_FREQ4_LL_FY2  1599000    /* KHz - 1.60 GHz */
-#define CPU_DVFS_FREQ5_LL_FY2  1500000    /* KHz - 1.50 GHz */
+#define CPU_DVFS_FREQ0_LL_FY2  1500000    /* KHz - Boot seguro 1.50 GHz */
+#define CPU_DVFS_FREQ1_LL_FY2  2002000    /* KHz - 2.00 GHz */
+#define CPU_DVFS_FREQ2_LL_FY2  1898000    /* KHz - 1.90 GHz */
+#define CPU_DVFS_FREQ3_LL_FY2  1807000    /* KHz - 1.80 GHz */
+#define CPU_DVFS_FREQ4_LL_FY2  1703000    /* KHz - 1.70 GHz */
+#define CPU_DVFS_FREQ5_LL_FY2  1599000    /* KHz - 1.60 GHz */
 #define CPU_DVFS_FREQ6_LL_FY2  1404000    /* KHz */
 #define CPU_DVFS_FREQ7_LL_FY2  1274000    /* KHz */
 #define CPU_DVFS_FREQ8_LL_FY2  1196000    /* KHz */
