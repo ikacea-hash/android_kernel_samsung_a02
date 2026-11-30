@@ -26,7 +26,7 @@ jobs:
           export CROSS_COMPILE=$(pwd)/toolchain/bin/arm-linux-androideabi-
           mkdir -p out
           make O=out ARCH=arm crdroid_a02_defconfig
-         ./scripts/config --file out/.config -d MTK_LASTBUS -d MTK_LATCH
+            ./scripts/config --file out/.config -d MTK_LASTBUS -d MTK_LATCH
           make O=out ARCH=arm olddefconfig
           make O=out ARCH=arm HOSTCFLAGS="-fcommon" KCFLAGS=-w CONFIG_SECTION_MISMATCH_WARN_ONLY=y -j$(nproc)
     
